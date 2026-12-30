@@ -52,11 +52,11 @@ MSc Computer Science student at University College Dublin. I build web and mobil
 <p><a href="https://upscaleai-six.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/UpscaleAI">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://dhrruvmistry.github.io/remindify/"><img src="images/remindify.jpg" alt="Remindify" width="100%"></a>
+<a href="https://remindify-sky.vercel.app"><img src="images/remindify.jpg" alt="Remindify" width="100%"></a>
 <h3>Remindify</h3>
 <p>A reminders app where your day is a sky. Drag the sun to a time and leave a reminder there.</p>
 <p><sub>Flutter, Dart, Firebase</sub></p>
-<p><a href="https://dhrruvmistry.github.io/remindify/"><b>Watch the film</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/remindify">Code</a></p>
+<p><a href="https://remindify-sky.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/remindify">Code</a></p>
 </td>
 </tr>
 </table>
