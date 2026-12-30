@@ -1,9 +1,71 @@
-### 🖥️ Step into my portfolio: **[dhruv-xp.vercel.app](https://dhruv-xp.vercel.app)**
-
-[![A 3D room with an old computer on the desk](https://raw.githubusercontent.com/dhrruvmistry/dhruv-xp/main/site/room/og.jpg)](https://dhruv-xp.vercel.app)
-
 # Hi, I'm Dhruv 👋
 
 MSc Computer Science student at University College Dublin. I build web and mobile apps, AI tools and the back ends behind them.
 
 [Portfolio](https://dhruv-xp.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dhrruvmistry) · [Email](mailto:dhruvmistry274@gmail.com)
+
+[![A 3D room with an old computer on the desk](https://raw.githubusercontent.com/dhrruvmistry/dhruv-xp/main/site/room/og.jpg)](https://dhruv-xp.vercel.app)
+
+**[Step into my portfolio](https://dhruv-xp.vercel.app)**: a 3D room with an old computer you can use.
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://citelight-one.vercel.app"><img src="images/citelight.jpg" alt="Citelight" width="100%"></a>
+<h3>Citelight</h3>
+<p>Ask your PDFs a question and see the exact line that answers it, highlighted on the page.</p>
+<p><sub>RAG, FastAPI, Next.js, LangChain, pgvector</sub></p>
+<p><a href="https://citelight-one.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/citelight">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://dhruv-interiors.vercel.app"><img src="images/dhruv-interiors.jpg" alt="Dhruv Interiors" width="100%"></a>
+<h3>Dhruv Interiors</h3>
+<p>A website for my dad's interior design company, where each floor of a tower opens into a real project.</p>
+<p><sub>WebGL, GSAP, Blender, Python</sub></p>
+<p><a href="https://dhruv-interiors.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/dhruv-interiors">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://waypoint-globe.vercel.app"><img src="images/waypoint.jpg" alt="WayPoint" width="100%"></a>
+<h3>WayPoint</h3>
+<p>Pick a city and get a plan for every day, built from real places with routes, weather and costs.</p>
+<p><sub>Next.js, TypeScript, WebGL, Postgres</sub></p>
+<p><a href="https://waypoint-globe.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/WayPoint">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://furrow-leaf.vercel.app"><img src="images/furrow.jpg" alt="Furrow" width="100%"></a>
+<h3>Furrow</h3>
+<p>Photograph a sick crop leaf to see what might be wrong, then plan the field. In English, Hindi and Marathi.</p>
+<p><sub>EfficientNetV2, ONNX Runtime Web, Next.js</sub></p>
+<p><a href="https://furrow-leaf.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/Furrow">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://upscaleai-six.vercel.app"><img src="images/upscaleai.jpg" alt="UpscaleAI" width="100%"></a>
+<h3>UpscaleAI</h3>
+<p>Makes small, noisy X-ray images four times larger and cleaner, without them leaving the browser. A team research project.</p>
+<p><sub>PyTorch, ONNX, WebGPU, React</sub></p>
+<p><a href="https://upscaleai-six.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/UpscaleAI">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://dhrruvmistry.github.io/remindify/"><img src="images/remindify.jpg" alt="Remindify" width="100%"></a>
+<h3>Remindify</h3>
+<p>A reminders app where your day is a sky. Drag the sun to a time and leave a reminder there.</p>
+<p><sub>Flutter, Dart, Firebase</sub></p>
+<p><a href="https://dhrruvmistry.github.io/remindify/"><b>Watch the film</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/remindify">Code</a></p>
+</td>
+</tr>
+</table>
+
+Also: [MoneyZen](https://moneyzen.vercel.app), a personal finance tracker with budgets, bills and receipt scanning ([code](https://github.com/dhrruvmistry/moneyzen)).
+
+## What I work with
+
+**Web:** TypeScript, React, Next.js, WebGL<br>
+**AI:** Python, PyTorch, ONNX, LangChain, RAG<br>
+**Back end:** FastAPI, Postgres, Firebase<br>
+**Mobile:** Flutter
