@@ -59,9 +59,16 @@ MSc Computer Science student at University College Dublin. I build web and mobil
 <p><a href="https://remindify-sky.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/remindify">Code</a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://moneyzen.vercel.app"><img src="images/moneyzen.jpg" alt="MoneyZen" width="100%"></a>
+<h3>MoneyZen</h3>
+<p>A personal finance tracker with budgets, bills and receipt scanning, where your spending shows up as stones in a zen garden.</p>
+<p><sub>Next.js, TypeScript, Supabase Postgres, Gemini</sub></p>
+<p><a href="https://moneyzen.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/moneyzen">Code</a></p>
+</td>
+</tr>
 </table>
-
-Also: [MoneyZen](https://moneyzen.vercel.app), a personal finance tracker with budgets, bills and receipt scanning ([code](https://github.com/dhrruvmistry/moneyzen)).
 
 ## What I work with
 
