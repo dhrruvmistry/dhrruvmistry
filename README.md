@@ -13,12 +13,21 @@ MSc Computer Science student at University College Dublin. I build web and mobil
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://pennyproof.vercel.app"><img src="images/pennyproof.jpg" alt="PennyProof" width="100%"></a>
+<h3>PennyProof</h3>
+<p>A payment system you’re invited to break. It keeps its books on five servers and stays right to the cent when they crash.</p>
+<p><sub>Java 21, Raft, gRPC, React, three.js</sub></p>
+<p><a href="https://pennyproof.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/pennyproof">Code</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://citelight-one.vercel.app"><img src="images/citelight.jpg" alt="Citelight" width="100%"></a>
 <h3>Citelight</h3>
 <p>Ask your PDFs a question and see the exact line that answers it, highlighted on the page.</p>
 <p><sub>RAG, FastAPI, Next.js, LangChain, pgvector</sub></p>
 <p><a href="https://citelight-one.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/citelight">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://dhruv-interiors.vercel.app"><img src="images/dhruv-interiors.jpg" alt="Dhruv Interiors" width="100%"></a>
 <h3>Dhruv Interiors</h3>
@@ -26,14 +35,21 @@ MSc Computer Science student at University College Dublin. I build web and mobil
 <p><sub>WebGL, GSAP, Blender, Python</sub></p>
 <p><a href="https://dhruv-interiors.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/dhruv-interiors">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://waypoint-globe.vercel.app"><img src="images/waypoint.jpg" alt="WayPoint" width="100%"></a>
 <h3>WayPoint</h3>
 <p>Pick a city and get a plan for every day, built from real places with routes, weather and costs.</p>
 <p><sub>Next.js, TypeScript, WebGL, Postgres</sub></p>
 <p><a href="https://waypoint-globe.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/WayPoint">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://moneyzen.vercel.app"><img src="images/moneyzen.jpg" alt="MoneyZen" width="100%"></a>
+<h3>MoneyZen</h3>
+<p>A personal finance tracker with budgets, bills and receipt scanning, where your spending shows up as stones in a zen garden.</p>
+<p><sub>Next.js, TypeScript, Supabase Postgres, Gemini</sub></p>
+<p><a href="https://moneyzen.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/moneyzen">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://furrow-leaf.vercel.app"><img src="images/furrow.jpg" alt="Furrow" width="100%"></a>
@@ -59,20 +75,11 @@ MSc Computer Science student at University College Dublin. I build web and mobil
 <p><a href="https://remindify-sky.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/remindify">Code</a></p>
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://moneyzen.vercel.app"><img src="images/moneyzen.jpg" alt="MoneyZen" width="100%"></a>
-<h3>MoneyZen</h3>
-<p>A personal finance tracker with budgets, bills and receipt scanning, where your spending shows up as stones in a zen garden.</p>
-<p><sub>Next.js, TypeScript, Supabase Postgres, Gemini</sub></p>
-<p><a href="https://moneyzen.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/moneyzen">Code</a></p>
-</td>
-</tr>
 </table>
 
 ## What I work with
 
 **Web:** TypeScript, React, Next.js, WebGL<br>
 **AI:** Python, PyTorch, ONNX, LangChain, RAG<br>
-**Back end:** FastAPI, Postgres, Firebase<br>
+**Back end:** Java, FastAPI, Postgres, Firebase<br>
 **Mobile:** Flutter
