@@ -84,6 +84,15 @@ MSc Computer Science student at University College Dublin. I build web and mobil
 <p><a href="https://remindify-sky.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/remindify">Code</a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/dhrruvmistry/irrinode"><img src="images/irrinode.jpg" alt="IrriNode" width="100%"></a>
+<h3>IrriNode</h3>
+<p>An app that lets farmers run their pumps and valves from home, by hand or on a schedule. Live in fields across Maharashtra and Tamil Nadu. I built it during my internship at SIFA Sanpra Systems, so the code is private.</p>
+<p><sub>Flutter, PHP, MySQL, MQTT</sub></p>
+<p><a href="https://github.com/dhrruvmistry/irrinode"><b>See what it does</b></a></p>
+</td>
+</tr>
 </table>
 
 ## What I work with
