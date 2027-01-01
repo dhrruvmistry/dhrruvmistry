@@ -2,7 +2,7 @@
 
 MSc Computer Science student at University College Dublin. I build web and mobile apps, AI tools and the back ends behind them.
 
-[Portfolio](https://dhruv-xp.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dhruvvmistry) · Email: [dhruvmistry274@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=dhruvmistry274@gmail.com)
+[Portfolio](https://dhruv-xp.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dhrruvmistry) · Email: [dhruvmistry274@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=dhruvmistry274@gmail.com)
 
 [![A 3D room with an old computer on the desk](https://raw.githubusercontent.com/dhrruvmistry/dhruv-xp/main/site/room/og.jpg)](https://dhruv-xp.vercel.app)
 
