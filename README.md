@@ -12,6 +12,15 @@ MSc Computer Science student at University College Dublin. I build web and mobil
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://dhrruvmistry.github.io/firstwatch/"><img src="images/firstwatch.jpg" alt="FirstWatch" width="100%"></a>
+<h3>FirstWatch</h3>
+<p>An AI on-call engineer. When a live online shop breaks, it finds out why, writes and tests the fix, and asks a person before changing anything. Broken on purpose 50 times, it found the real cause 46 times.</p>
+<p><sub>Python, MCP, AI agents, Docker, OpenTelemetry, Gemini</sub></p>
+<p><a href="https://dhrruvmistry.github.io/firstwatch/"><b>See it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/firstwatch">Code</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://pennyproof.vercel.app"><img src="images/pennyproof.jpg" alt="PennyProof" width="100%"></a>
 <h3>PennyProof</h3>
