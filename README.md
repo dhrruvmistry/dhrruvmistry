@@ -2,22 +2,29 @@
 
 MSc Computer Science student at University College Dublin. I build web and mobile apps, AI tools and the back ends behind them.
 
-[Portfolio](https://dhruv-xp.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dhrruvmistry) · [Email](mailto:dhruvmistry274@gmail.com)
+[Portfolio](https://dhruv-xp.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dhrruvmistry) · Email: [dhruvmistry274@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=dhruvmistry274@gmail.com)
 
 [![A 3D room with an old computer on the desk](https://raw.githubusercontent.com/dhrruvmistry/dhruv-xp/main/site/room/og.jpg)](https://dhruv-xp.vercel.app)
 
-**[Step into my portfolio](https://dhruv-xp.vercel.app)**: a 3D room with an old computer you can use.
+**[Step into my portfolio](https://dhruv-xp.vercel.app)**: a 3D room with an old computer you can use. [Code](https://github.com/dhrruvmistry/dhruv-xp)
 
 ## Projects
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://dhrruvmistry.github.io/firstwatch/"><img src="images/firstwatch.jpg" alt="FirstWatch" width="100%"></a>
 <h3>FirstWatch</h3>
 <p>An AI on-call engineer. When a live online shop breaks, it finds out why, writes and tests the fix, and asks a person before changing anything. Broken on purpose 50 times, it found the real cause 46 times.</p>
 <p><sub>Python, MCP, AI agents, Docker, OpenTelemetry, Gemini</sub></p>
 <p><a href="https://dhrruvmistry.github.io/firstwatch/"><b>See it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/firstwatch">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dhrruvmistry/irrinode"><img src="images/irrinode.jpg" alt="IrriNode" width="100%"></a>
+<h3>IrriNode</h3>
+<p>An app that lets farmers run their pumps and valves from home, by hand or on a schedule. Live in fields across Maharashtra and Tamil Nadu. I built it during my internship at SIFA Sanpra Systems, so the code is private.</p>
+<p><sub>Flutter, PHP, MySQL, MQTT</sub></p>
+<p><a href="https://github.com/dhrruvmistry/irrinode"><b>See what it does</b></a></p>
 </td>
 </tr>
 <tr>
@@ -82,15 +89,6 @@ MSc Computer Science student at University College Dublin. I build web and mobil
 <p>A reminders app where your day is a sky. Drag the sun to a time and leave a reminder there.</p>
 <p><sub>Flutter, Dart, Firebase</sub></p>
 <p><a href="https://remindify-sky.vercel.app"><b>Try it live</b></a> &nbsp; <a href="https://github.com/dhrruvmistry/remindify">Code</a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/dhrruvmistry/irrinode"><img src="images/irrinode.jpg" alt="IrriNode" width="100%"></a>
-<h3>IrriNode</h3>
-<p>An app that lets farmers run their pumps and valves from home, by hand or on a schedule. Live in fields across Maharashtra and Tamil Nadu. I built it during my internship at SIFA Sanpra Systems, so the code is private.</p>
-<p><sub>Flutter, PHP, MySQL, MQTT</sub></p>
-<p><a href="https://github.com/dhrruvmistry/irrinode"><b>See what it does</b></a></p>
 </td>
 </tr>
 </table>
